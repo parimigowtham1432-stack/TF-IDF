@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TF-IDF & Vector Space Similarity Analyzer</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #0F172A;
+            color: #F8FAFC;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 1.5rem;
+            box-sizing: border-box;
+        }
+        .card {
+            background: #1E293B;
+            border-radius: 16px;
+            padding: 2.5rem;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+        }
+        h1 {
+            font-size: 1.8rem;
+            color: #38BDF8;
+            margin-bottom: 0.5rem;
+        }
+        p {
+            color: #94A3B8;
+            line-height: 1.6;
+        }
+        .notice {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            border-radius: 8px;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            color: #E2E8F0;
+            font-size: 0.95rem;
+        }
+        .btn {
+            display: inline-block;
+            background: #38BDF8;
+            color: #0F172A;
+            font-weight: 700;
+            padding: 0.8rem 1.6rem;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>⚡ TF-IDF & Vector Space Analyzer</h1>
+        <p>Document Representation, Term Weighting Models & Cosine Similarity Analysis</p>
+        
+        <div class="notice">
+            ⚠️ <b>Note on Netlify Deployment:</b> Netlify is a static website host and does not run Python backends. Streamlit requires a live Python runtime server.
+        </div>
+
+        <p>To run the live interactive Python app for free, please use <b>Streamlit Community Cloud</b> or <b>Hugging Face Spaces</b>.</p>
+
+        <a href="https://share.streamlit.io/" target="_blank" class="btn">Deploy Free on Streamlit Cloud</a>
+    </div>
+</body>
+</html>
