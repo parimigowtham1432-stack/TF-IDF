@@ -1,0 +1,7 @@
+[build]
+  publish = "tf/tfidf-vsm-project/public"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
